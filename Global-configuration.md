@@ -22,3 +22,4 @@ devices:
     last_seen: true # Publish packet received date
     command: true # Accept command to this device
 ```
+
