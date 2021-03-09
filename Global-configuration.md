@@ -1,5 +1,3 @@
-# Global configuration
-
 ```yaml
 enocean:
 
