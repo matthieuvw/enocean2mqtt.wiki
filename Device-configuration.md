@@ -1,5 +1,3 @@
-# Device configuration
-
 ## Default behaviour
 
 Publish once per data contained in radio packet : `<mqtt.topic_prefix>/<device.name>/<data_shortcut> <value>`
